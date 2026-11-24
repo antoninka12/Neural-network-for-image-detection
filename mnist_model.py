@@ -158,15 +158,6 @@ class MNISTCNN(nn.Module):
 
         return x
 
-def main():
-    model = MNISTCNN()
-
-    test_x = torch.randn(64, 1, 28, 28)
-    wynik = model(test_x)
-
-    print(wynik.shape)
-
-
 if __name__ == "__main__":
     # Pobieramy dane MNIST
     train_loader, test_loader = get_dataloaders()

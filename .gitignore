@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Pytest
+.pytest_cache/
+
+# Code coverage
+.coverage
+htmlcov/
+
+# Zbiór danych MNIST
+data/
